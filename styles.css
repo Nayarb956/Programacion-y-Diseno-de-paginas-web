@@ -1,0 +1,98 @@
+*{
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    margin: 0;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+
+    background: linear-gradient(to right, #dbeafe, #bfdbfe);
+}
+
+/* TARJETA */
+.tarjeta{
+
+    width: 100%;
+
+    padding: 20px;
+
+    border: 2px solid black;
+
+    margin: 20px;
+
+    background-color: aliceblue;
+
+    border-radius: 10px;
+}
+
+/* IMAGEN */
+.img{
+    display: flex;
+    justify-content: center;
+}
+
+img{
+    border-radius: 10px;
+}
+
+/* TITULOS */
+h1{
+    font-size: 48px;
+    font-weight: bold;
+    text-align: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    letter-spacing: 2px;
+}
+
+h2{
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    letter-spacing: 2px;
+}
+
+h3{
+    font-size: 26px;
+    font-weight: bold;
+    font-style: italic;
+
+    text-align: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    letter-spacing: 2px;
+}
+
+/* PARRAFOS */
+p{
+    font-size: 14px;
+
+    text-align: left;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    line-height: 1.5;
+
+    letter-spacing: 1px;
+}
+
+/* MEDIA QUERY */
+@media (min-width: 768px){
+
+    .tarjeta{
+        max-width: 700px;
+    }
+
+}
